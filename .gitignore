@@ -1,0 +1,35 @@
+```
+# Build artifacts
+repo_merge/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py~
+*.py.class
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+```
